@@ -14,7 +14,7 @@ dependencies = [
     "redis>=5",
     "tzdata>=2026.6",
     "uvicorn[standard]>=0.54.0",
-    "yt-dlp[default]>=2026.10.26",
+    "yt-dlp[default]>=2026.11.23",
 ]
 
 [dependency-groups]
